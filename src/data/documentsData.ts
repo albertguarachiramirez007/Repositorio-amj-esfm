@@ -1,0 +1,72 @@
+export interface AcademicDocument {
+  id: string;
+  title: string;
+  author: string;
+  specialty: string;
+  year: number;
+  summary: string;
+  downloadPath: string;
+  fileName: string;
+  fileFormat: 'DOCX' | 'PDF' | 'ODT';
+  documentType?: string;
+  keywords?: string[];
+}
+
+/**
+ * Catálogo oficial de trabajos académicos de la ESFM "Ángel Mendoza Justiniano".
+ *
+ * Para agregar o actualizar documentos:
+ * 1. Coloca el archivo (.docx o .pdf) dentro de la carpeta `public/docs/`.
+ * 2. Añade un nuevo objeto en el arreglo `documentsData` con la ruta `/docs/nombre-del-archivo.ext`.
+ */
+export const documentsData: AcademicDocument[] = [
+  {
+    id: 'ESFM-AMJ-2026-001',
+    title: 'Antagonismo identitario en Bolivia',
+    author: 'ESFM «Ángel Mendoza Justiniano»',
+    specialty: 'Ciencias Sociales',
+    year: 2026,
+    documentType: 'Ensayo de investigación',
+    fileFormat: 'DOCX',
+    fileName: 'Antagonismo-identitario-en-Bolivia.docx',
+    downloadPath: '/docs/Antagonismo-identitario-en-Bolivia.docx',
+    summary:
+      'Análisis crítico sobre las tensiones históricas, culturales y sociopolíticas que configuran el antagonismo identitario en el contexto boliviano contemporáneo. A partir de una revisión de los discursos regionales, étnicos y comunitarios, el documento examina cómo la construcción de identidades colectivas incide en la convivencia democrática, la interculturalidad y los procesos pedagógicos en la formación docente.',
+    keywords: [
+      'Identidad',
+      'Bolivia',
+      'Interculturalidad',
+      'Ciencias Sociales',
+      'Sociología educativa',
+    ],
+  },
+  {
+    id: 'ESFM-AMJ-2026-002',
+    title: 'Museo Histórico Ildefonso Murguía',
+    author: 'ESFM «Ángel Mendoza Justiniano»',
+    specialty: 'Ciencias Sociales',
+    year: 2026,
+    documentType: 'Documento patrimonial e histórico',
+    fileFormat: 'DOCX',
+    fileName: 'Museo-Historico-Ildefonso-Murguia.docx',
+    downloadPath: '/docs/Museo-Historico-Ildefonso-Murguia.docx',
+    summary:
+      'Estudio documental y patrimonial sobre el Museo Histórico «Ildefonso Murguía» de la ciudad de Oruro. El trabajo aborda el valor histórico de sus colecciones, su importancia en la preservación de la memoria regional y nacional, y las posibilidades pedagógicas que ofrece como espacio educativo para la enseñanza de la historia en la formación de maestras y maestros.',
+    keywords: [
+      'Museo Histórico',
+      'Ildefonso Murguía',
+      'Oruro',
+      'Patrimonio cultural',
+      'Historia de Bolivia',
+    ],
+  },
+];
+
+export const INSTITUTIONAL_SPECIALTIES: string[] = [
+  'Ciencias Sociales',
+  'Comunicación y Lenguajes',
+  'Educación Primaria Comunitaria Vocacional',
+  'Matemática',
+  'Cosmovisiones, Filosofía y Psicología',
+  'Ciencias Naturales: Biología - Geografía',
+];

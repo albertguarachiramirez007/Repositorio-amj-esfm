@@ -1,0 +1,8 @@
+{
+  "name": "Repositorio Académico — ESFM Ángel Mendoza Justiniano",
+  "description": "Repositorio digital de trabajos académicos, investigaciones educativas y ensayos de la Escuela Superior de Formación de Maestros Ángel Mendoza Justiniano.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
