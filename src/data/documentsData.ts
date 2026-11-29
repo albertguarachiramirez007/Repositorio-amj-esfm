@@ -60,6 +60,26 @@ export const documentsData: AcademicDocument[] = [
       'Historia de Bolivia',
     ],
   },
+  {
+    id: 'ESFM-AMJ-2025-003',
+    title: 'Percepción Histórica de la Guerra del Pacífico en la Formación Docente',
+    author: 'Albert Alexander Guarachi Ramírez',
+    specialty: 'Ciencias Sociales',
+    year: 2025,
+    documentType: 'Artículo de investigación',
+    fileFormat: 'DOCX',
+    fileName: 'Percepcion-sobre-la-Guerra-del-Pacifico.docx',
+    downloadPath: '/docs/Percepcion-sobre-la-Guerra-del-Pacifico.docx',
+    summary:
+      'Estudio cuantitativo realizado con 31 estudiantes de la E.S.F.M. Ángel Mendoza Justiniano sobre la persistencia de narrativas míticas, causas geopolíticas y económicas de la Guerra del Pacífico y la viabilidad de un módulo de desmitificación histórica.',
+    keywords: [
+      'Guerra del Pacífico',
+      'Desmitificación histórica',
+      'Formación docente',
+      'Ciencias Sociales',
+      'Geopolítica',
+    ],
+  },
 ];
 
 export const INSTITUTIONAL_SPECIALTIES: string[] = [
