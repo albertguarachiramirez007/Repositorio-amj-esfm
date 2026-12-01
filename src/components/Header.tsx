@@ -10,7 +10,8 @@ export function Header({ onExploreClick }: HeaderProps) {
           href="#inicio"
           className="font-serif text-base sm:text-lg font-semibold tracking-tight text-stone-900 whitespace-nowrap shrink-0 truncate max-w-[230px] sm:max-w-none focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#8C2D19]"
         >
-          ESFM Ángel Mendoza Justiniano
+          SEMILLAS PEDAGOGICAS 
+          Revista de investigacion Educativa 
         </a>
 
         <nav
