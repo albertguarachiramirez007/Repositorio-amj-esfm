@@ -33,7 +33,7 @@ export function Hero({
 
               <p className="mt-5 text-base md:text-lg leading-relaxed text-stone-600 max-w-xl">
                 Espacio institucional de acceso abierto para la consulta, búsqueda y
-                descarga directa de ensayos, monografías e investigaciones educativas
+                descarga directa de monografías, ensayos e investigaciones educativas
                 desarrolladas en la ESFM «Ángel Mendoza Justiniano».
               </p>
             </div>
