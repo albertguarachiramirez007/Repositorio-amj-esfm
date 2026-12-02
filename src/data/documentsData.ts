@@ -21,6 +21,19 @@ export interface AcademicDocument {
  */
 export const documentsData: AcademicDocument[] = [
   {
+    id: 'tomo-3-semillas-pedagogicas',
+    title: 'Semillas Pedagógicas: Bitácoras de un maestro en formación en el área de Biología - Geografía (Tomo 3)',
+    author: 'Colectivo de educadores "Pensar Epistémico" (Coord. Lic. Melanio Chipana Flores)',
+    specialty: 'Biología - Geografía',
+    year: 2026,
+    summary: 'Compendio de investigaciones y ensayos elaborados en el marco de IEPC-PEC en unidades educativas de Oruro, abordando gamificación, biotextos interactivos, laboratorios físicos y virtuales, lectura comprensiva y rol docente.',
+    downloadPath: '/docs/tomo-3-semillas-pedagogicas.pdf',
+    fileName: 'tomo-3-semillas-pedagogicas.pdf',
+    fileFormat: 'PDF',
+    documentType: 'Revista Educativa',
+    keywords: ['Biología - Geografía', 'Semillas Pedagógicas', 'IEPC-PEC', 'Oruro', 'Investigación Educativa']
+  },
+  {
     id: 'ESFM-AMJ-2026-001',
     title: 'Antagonismo identitario en Bolivia',
     author: 'ESFM «Ángel Mendoza Justiniano»',
